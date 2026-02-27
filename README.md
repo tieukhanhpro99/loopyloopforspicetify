@@ -2,7 +2,7 @@
 
 A Spicetify extension that lets you set a loop region on Spotify's progress bar — useful for practicing music, transcribing, or repeating a specific section of a track.
 
-Originally created by [khanhas](https://github.com/khanhas). Updated to v0.3 for compatibility with modern Spicetify (2.x) and current Spotify UI.
+Originally created by [khanhas](https://github.com/khanhas). Updated to v0.3 for compatibility with modern Spicetify (2.x) and current Spotify UI with the help of [Claude](https://claude.ai) (Anthropic).
 
 ## Usage
 
@@ -56,6 +56,11 @@ spicetify apply
 
 ### v0.1 (original by khanhas)
 - Initial release
+
+## Credits
+
+- Original extension: [khanhas](https://github.com/khanhas)
+- Debugging & fixes: assisted by [Claude](https://claude.ai) (Anthropic)
 
 ## License
 
